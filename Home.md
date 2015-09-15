@@ -4,6 +4,6 @@ Bienvenido a la wiki de Kaanbal
 
 
 
-For the wiki in English, please click [here](English.html) 
+For the wiki in English, please click [here](English) 
 
-Para la wiki en español, por favor de clic [aquí](espanish.html) 
+Para la wiki en español, por favor de clic [aquí](Spanish) 
